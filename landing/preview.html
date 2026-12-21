@@ -25,7 +25,10 @@
 
   /* ---------- HERO ---------- */
   .hero{position:relative;background:#3b8ff0 url(/media/hd-pc.jpg) center bottom/cover no-repeat;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;overflow:hidden}
-  .hero::before{content:"";position:absolute;inset:0 0 50% 0;background:linear-gradient(180deg,rgba(4,30,110,.28),rgba(4,30,110,0));pointer-events:none}
+  .hero::after,.final::after{content:"";position:absolute;inset:-16px;background:inherit;filter:blur(3px);z-index:0;pointer-events:none}
+  .hero>*,.final>*{position:relative;z-index:2}
+  .final{overflow:hidden}
+  .hero::before{z-index:1;content:"";position:absolute;inset:0 0 50% 0;background:linear-gradient(180deg,rgba(4,30,110,.28),rgba(4,30,110,0));pointer-events:none}
   .top{position:relative;width:100%;display:flex;align-items:center;justify-content:space-between;height:92px}
   .top img{height:54px;width:auto;display:block;filter:drop-shadow(0 3px 6px rgba(0,0,0,.25))}
   .btn-y{background:linear-gradient(180deg,#FFE364 0%,#FFD23A 55%,#FFC414 100%);color:#1A1400;text-decoration:none;font-weight:800;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;box-shadow:inset 0 2px 0 rgba(255,255,255,.55),inset 0 -2px 0 rgba(150,100,0,.18),0 10px 24px rgba(0,35,110,.35);transition:transform .12s ease,box-shadow .12s ease}
