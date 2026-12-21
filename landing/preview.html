@@ -36,7 +36,6 @@
   .eyebrow{color:#FFD23A;font-weight:800;font-size:19px;letter-spacing:.06em;text-transform:uppercase;text-shadow:0 2px 8px rgba(0,40,120,.45)}
   .h1{position:relative;margin-top:0;white-space:nowrap;font-size:clamp(50px,5.4vw,84px);line-height:.9;font-weight:800;font-style:italic;color:#fff;text-shadow:0 4px 0 rgba(0,40,130,.25),0 10px 28px rgba(0,30,100,.45)}
   .h1 .y{color:#FFD23A;position:relative}
-  .h1 svg{position:absolute;right:-.62em;top:.04em;width:.5em;height:.5em}
   .lead{margin-top:20px;font-size:21px;line-height:1.4;font-weight:700;color:#fff;max-width:600px;text-shadow:0 2px 10px rgba(0,40,120,.45)}
   .pill{margin-top:26px;display:inline-flex;align-items:center;gap:14px;padding:8px 30px 8px 9px;min-height:64px;border-radius:999px;border:3px solid #FFD23A;background:linear-gradient(180deg,rgba(20,80,190,.55),rgba(10,50,150,.55));color:#fff;text-decoration:none;font-family:"Baloo 2",sans-serif;font-style:italic;font-weight:800;font-size:25px;transform:rotate(-3deg);box-shadow:0 0 0 5px rgba(255,210,58,.14),0 12px 30px rgba(0,25,90,.35);text-shadow:0 2px 6px rgba(0,30,90,.35)}
   .pill span{width:44px;height:44px;border-radius:50%;background:linear-gradient(180deg,#FFE364,#FFC414);display:inline-flex;align-items:center;justify-content:center;flex:none;box-shadow:0 3px 8px rgba(0,30,90,.3)}
@@ -51,11 +50,11 @@
   .get .btn-y{min-height:60px;font-family:"Baloo 2",sans-serif;font-size:26px;gap:10px;letter-spacing:.01em}
   .get .btn-y svg{width:24px;height:24px}
   .badges{display:flex;gap:12px}
-  .badge{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:9px;background:#000;color:#fff;text-decoration:none;padding:6px 12px;border-radius:12px;border:1px solid #A6A6A6;min-height:50px;transition:transform .12s ease}
+  .badge{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:9px;background:#000;color:#fff;text-decoration:none;padding:3px 14px;border-radius:10px;border:1px solid #A6A6A6;min-height:44px;transition:transform .12s ease}
   .badge:active{transform:scale(.97)}
-  .badge small{display:block;font-size:10px;font-weight:600;line-height:1.1}
-  .badge b{display:block;font-size:18px;font-weight:700;line-height:1.1}
-  .badge svg{width:24px;height:24px}
+  .badge small{display:block;font-size:9px;font-weight:600;line-height:1}
+  .badge b{display:block;font-size:17px;font-weight:700;line-height:1.05}
+  .badge svg{width:20px;height:20px}
 
   /* ---------- SECCIONES ---------- */
   section.s{padding:88px 0}
@@ -110,10 +109,10 @@
     .get .btn-y{min-height:52px;font-size:22px}
     .get .btn-y svg{width:20px;height:20px}
     .lead{order:3;margin-top:8px;font-size:15px;line-height:1.35;max-width:330px}
-    .badge{padding:5px 8px;gap:6px;min-height:44px;border-radius:10px}
-    .badge b{font-size:15px}
-    .badge small{font-size:9px}
-    .badge svg{width:20px;height:20px}
+    .badge{padding:2px 8px;gap:6px;min-height:36px;border-radius:8px}
+    .badge b{font-size:14px}
+    .badge small{font-size:8px}
+    .badge svg{width:17px;height:17px}
     .h2{font-size:36px}
     .final .h2{font-size:46px}
     .grid3{grid-template-columns:1fr}
@@ -133,7 +132,7 @@
 
   <div class="wrap hero-c">
    <div class="copy">
-    <h1 class="h1">Conocé amigos<br><span class="y">de verdad<svg viewBox="0 0 64 64" fill="none" stroke="#FFD23A" stroke-width="7" stroke-linecap="round" aria-hidden="true"><path d="M10 26 24 6M16 40l32-12M14 54h30"/></svg></span></h1>
+    <h1 class="h1">Conocé amigos<br><span class="y">de verdad</span></h1>
     <p class="lead">Fútbol en la plaza, mate en el parque, un asado, salir a correr y mucho más.</p>
     <a class="pill" href="#como"><span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0B2A5B" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>Creá tu plan o sumate a uno</a>
 
@@ -142,9 +141,9 @@
         <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1A1400" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Descargar
       </a>
       <div class="badges">
-        <a class="badge" href="https://apps.apple.com/app/yovoy-app/id6759808659" aria-label="Descargar en App Store">
+        <a class="badge" href="https://apps.apple.com/app/yovoy-app/id6759808659" aria-label="Disponible en App Store">
           <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.14.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.4-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.75-.96 2.79 1.02.08 2.05-.51 2.68-1.27z"/></svg>
-          <span><small>Descargalo en</small><b>App Store</b></span>
+          <span><small>Disponible en</small><b>App Store</b></span>
         </a>
         <a class="badge" href="https://play.google.com/store/apps/details?id=com.efra.yovoy" aria-label="Disponible en Google Play">
           <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.4 12l-9.8 9.8c-.36-.2-.6-.6-.6-1.07V3.27c0-.47.24-.87.6-1.07z"/><path fill="#FBBC04" d="m16.8 15.4-3.4-3.4 3.4-3.4 3.83 2.18c.84.48.84 1.96 0 2.44z"/><path fill="#4285F4" d="M3.6 2.2c.3-.17.68-.2 1.04 0L16.8 8.6 13.4 12z"/><path fill="#EA4335" d="M13.4 12l3.4 3.4-12.16 6.4c-.36.2-.74.17-1.04 0z"/></svg>
