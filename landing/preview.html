@@ -127,7 +127,7 @@
 <header class="hero" id="inicio">
   <div class="wrap top">
     <a href="#inicio" aria-label="YoVoy, inicio"><img src="https://cdn.jsdelivr.net/gh/yovoyapp/yovoy-soporte@9514c4bd15e208237136537472a052eafcaaa843/landing/logo.webp" alt="¡YoVoy! app" width="420" height="207"></a>
-    <a class="btn-y" href="#bajar">Descargar</a>
+    <a class="btn-y" href="https://apps.apple.com/app/yovoy-app/id6759808659" data-store rel="noopener">Descargar</a>
   </div>
 
   <div class="wrap hero-c">
@@ -238,8 +238,8 @@ function p(){var r=v.play();if(r&&r.catch)r.catch(function(){});}
 p();v.addEventListener("loadeddata",p);
 ["touchstart","pointerdown","scroll","keydown"].forEach(function(e){window.addEventListener(e,p,{once:true,passive:true});});
 document.addEventListener("visibilitychange",function(){if(!document.hidden)p();});}
-var a=/android/i.test(navigator.userAgent),b=document.querySelector("[data-store]");
-if(a&&b)b.href="https://play.google.com/store/apps/details?id=com.efra.yovoy";})();
+var a=/android/i.test(navigator.userAgent),b=document.querySelectorAll("[data-store]");
+if(a)b.forEach(function(x){x.href="https://play.google.com/store/apps/details?id=com.efra.yovoy";});})();
 </script>
 </body>
 </html>
