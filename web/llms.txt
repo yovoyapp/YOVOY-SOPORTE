@@ -1,0 +1,23 @@
+# YoVoy
+
+> YoVoy es una app gratuita (iOS y Android) para conocer gente nueva y hacer amigos con planes en persona. Abrís el mapa, ves qué planes hay hoy cerca tuyo (fútbol, mate, asado, running, salidas) y te sumás con un toque ("Yo voy"). No es una app de citas: los planes son en grupo y por actividad.
+
+- Gente real: verificación facial al registrarse, teléfono verificado y solo mayores de 18.
+- Check-in por GPS al llegar al plan, que arma la reputación de confiabilidad de cada persona.
+- Planes "Solo mujeres", "Solo hombres" o "Mixto", contactos de confianza, bloqueo y reportes.
+- Funciona en cualquier país, en español e inglés. Hay más actividad en Buenos Aires.
+- Gratis, con una suscripción opcional llamada YoVoy Pro.
+
+## Páginas principales
+
+- [Inicio](https://www.yovoyplanes.com/): qué es YoVoy, cómo funciona, tipos de planes y preguntas frecuentes.
+
+## Descarga
+
+- [App Store](https://apps.apple.com/app/yovoy-app/id6759808659)
+- [Google Play](https://play.google.com/store/apps/details?id=com.efra.yovoy)
+
+## Contacto
+
+- yovoy.applestore@gmail.com
+- [Términos](https://yo-voy-app.web.app/terminos.html) · [Privacidad](https://yo-voy-app.web.app/privacidad.html)
