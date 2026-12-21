@@ -13,8 +13,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="preload" as="image" href="https://cdn.jsdelivr.net/gh/yovoyapp/yovoy-soporte@9514c4bd15e208237136537472a052eafcaaa843/landing/cielo-movil2.jpg" media="(max-width: 760px)">
-<link rel="preload" as="image" href="https://cdn.jsdelivr.net/gh/yovoyapp/yovoy-soporte@9514c4bd15e208237136537472a052eafcaaa843/landing/cielo-pc.jpg" media="(min-width: 761px)">
+<link rel="preload" as="image" href="/media/hd-movil.jpg" media="(max-width: 760px)">
+<link rel="preload" as="image" href="/media/hd-pc.jpg" media="(min-width: 761px)">
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -24,7 +24,7 @@
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
 
   /* ---------- HERO ---------- */
-  .hero{position:relative;background:#3b8ff0 url(https://cdn.jsdelivr.net/gh/yovoyapp/yovoy-soporte@9514c4bd15e208237136537472a052eafcaaa843/landing/cielo-pc.jpg) center bottom/cover no-repeat;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;overflow:hidden}
+  .hero{position:relative;background:#3b8ff0 url(/media/hd-pc.jpg) center bottom/cover no-repeat;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;overflow:hidden}
   .hero::before{content:"";position:absolute;inset:0 0 50% 0;background:linear-gradient(180deg,rgba(4,30,110,.28),rgba(4,30,110,0));pointer-events:none}
   .top{position:relative;width:100%;display:flex;align-items:center;justify-content:space-between;height:92px}
   .top img{height:54px;width:auto;display:block;filter:drop-shadow(0 3px 6px rgba(0,0,0,.25))}
@@ -82,15 +82,15 @@
   summary{cursor:pointer;font-weight:800;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}
   summary::-webkit-details-marker{display:none}
   details p{margin-top:10px;color:#3D5A85;font-weight:600;line-height:1.7}
-  .final{position:relative;text-align:center;padding:96px 0 300px;background:#3b8ff0 url(https://cdn.jsdelivr.net/gh/yovoyapp/yovoy-soporte@9514c4bd15e208237136537472a052eafcaaa843/landing/cielo-pc.jpg) center bottom/cover no-repeat}
+  .final{position:relative;text-align:center;padding:96px 0 300px;background:#3b8ff0 url(/media/hd-pc.jpg) center bottom/cover no-repeat}
   .final .h2{color:#fff;font-size:70px;text-shadow:0 6px 18px rgba(0,40,120,.4)}
   footer{background:#0B2A5B;color:#BFD3F2;padding:36px 0}
   footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
   footer a{color:#fff;text-decoration:none;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
 
   @media (max-width:760px){
-    .hero{background-image:url(https://cdn.jsdelivr.net/gh/yovoyapp/yovoy-soporte@9514c4bd15e208237136537472a052eafcaaa843/landing/cielo-movil2.jpg);background-position:center bottom}
-    .final{background-image:url(https://cdn.jsdelivr.net/gh/yovoyapp/yovoy-soporte@9514c4bd15e208237136537472a052eafcaaa843/landing/cielo-movil2.jpg);padding-bottom:300px}
+    .hero{background-image:url(/media/hd-movil.jpg);background-position:center bottom}
+    .final{background-image:url(/media/hd-movil.jpg);padding-bottom:300px}
     .wrap{padding:0 16px}
     .top{height:60px}
     .top img{height:40px}
