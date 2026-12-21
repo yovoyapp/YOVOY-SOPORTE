@@ -15,7 +15,11 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preload" as="image" href="/media/hd-movil.jpg" media="(max-width: 760px)">
 <link rel="preload" as="image" href="/media/hd-pc.jpg" media="(min-width: 761px)">
+<script>document.documentElement.className+=" ld";</script>
 <style>
+  html.ld{background:#3b8ff0;overflow:hidden}
+  html.ld body{filter:blur(18px);opacity:.55;transform:scale(1.03)}
+  body{transition:filter .7s ease,opacity .7s ease,transform .7s ease}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{font-family:Nunito,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#0B2A5B;background:#fff;overflow-x:hidden}
@@ -243,6 +247,17 @@ p();v.addEventListener("loadeddata",p);
 document.addEventListener("visibilitychange",function(){if(!document.hidden)p();});}
 var a=/android/i.test(navigator.userAgent),b=document.querySelectorAll("[data-store]");
 if(a)b.forEach(function(x){x.href="https://play.google.com/store/apps/details?id=com.efra.yovoy";});})();
+</script>
+<script>
+(function(){var h=document.documentElement,done=false;
+function show(){if(done)return;done=true;h.classList.remove("ld");setTimeout(function(){document.body.style.transition="none";document.body.style.filter="";document.body.style.transform="";},800);}
+var w=[];var m=matchMedia("(max-width: 760px)").matches;
+w.push(new Promise(function(r){var i=new Image();i.onload=i.onerror=r;i.src=m?"/media/hd-movil.jpg":"/media/hd-pc.jpg";}));
+var v=document.querySelector(".phone video");
+if(v&&v.poster)w.push(new Promise(function(r){var i=new Image();i.onload=i.onerror=r;i.src=v.poster;}));
+if(document.fonts&&document.fonts.ready)w.push(document.fonts.ready);
+Promise.all(w).then(function(){requestAnimationFrame(function(){requestAnimationFrame(show);});});
+setTimeout(show,3000);})();
 </script>
 </body>
 </html>
