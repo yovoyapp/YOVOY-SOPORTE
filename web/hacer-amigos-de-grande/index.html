@@ -197,8 +197,10 @@ footer a{color:#fff;text-decoration:none;font-weight:700;min-height:40px;display
   <div style="background:#fff;color:#0B2A5B;border-radius:22px;padding:22px 20px;max-width:330px;font-family:Nunito,system-ui,sans-serif;box-shadow:0 18px 40px rgba(0,0,0,.35);position:relative">
     <div style="position:absolute;top:-10px;right:26px;font-size:34px;line-height:1">⬆</div>
     <b style="display:block;font-size:20px;line-height:1.2;margin-bottom:8px">Abrilo en Safari para bajar la app</b>
-    <p style="margin:0 0 14px;font-size:16px;line-height:1.45">TikTok no deja abrir el App Store desde acá. Tocá los <b>⋯</b> arriba a la derecha y elegí <b>"Abrir en el navegador"</b>. Ahí tocá de nuevo "Descargar en App Store".</p>
-    <button id="ttcopy" type="button" style="width:100%;min-height:46px;border:0;border-radius:999px;background:#FFD23A;color:#1A1400;font-weight:800;font-size:16px">Copiar link para Safari</button>
+    <p style="margin:0 0 14px;font-size:16px;line-height:1.45">TikTok no deja abrir el App Store desde acá. Tocá el botón y la app se abre en Safari, lista para descargar.</p>
+    <a id="ttsafari" href="#" style="display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;border-radius:999px;background:#FFD23A;color:#1A1400;font-weight:800;font-size:17px;text-decoration:none">Abrir en Safari</a>
+    <p id="tthelp" style="display:none;margin:10px 0 0;font-size:14px;line-height:1.4;color:#3D5A85">Si no se abrió, tocá los <b>⋯</b> arriba a la derecha y elegí "Abrir en el navegador".</p>
+    <button id="ttcopy" type="button" style="width:100%;min-height:44px;border:0;background:none;color:#0E5BD8;font-weight:800;font-size:15px;margin-top:6px">Copiar link</button>
     <button id="ttclose" type="button" style="width:100%;min-height:44px;border:0;background:none;color:#3D5A85;font-weight:700;font-size:15px;margin-top:6px">Cerrar</button>
   </div>
 </div>
@@ -214,11 +216,24 @@ footer a{color:#fff;text-decoration:none;font-weight:700;min-height:40px;display
       e.preventDefault();
       box.style.display = 'flex';
     }, true);
+    const u = location.origin + location.pathname + '?ir=appstore';
+    const sa = document.getElementById('ttsafari');
+    sa.href = 'x-safari-' + u;
+    sa.addEventListener('click', () => { setTimeout(() => { document.getElementById('tthelp').style.display = 'block'; }, 1500); });
     document.getElementById('ttclose').addEventListener('click', () => { box.style.display = 'none'; });
     document.getElementById('ttcopy').addEventListener('click', async ev => {
-      try { await navigator.clipboard.writeText(location.href.split('#')[0]); ev.target.textContent = '¡Copiado! Pegalo en Safari'; }
+      try { await navigator.clipboard.writeText(location.origin + location.pathname + '?ir=appstore'); ev.target.textContent = '¡Copiado! Pegalo en Safari'; }
       catch (err) { ev.target.textContent = 'Copiá: www.yovoyplanes.com'; }
     });
+  }
+}
+</script>
+<script>
+{
+  const ua0 = navigator.userAgent;
+  if (/[?&]ir=appstore/.test(location.search) && /iPhone|iPad|iPod/i.test(ua0) && !/musical_ly|BytedanceWebview|Bytedance|TikTok|trill/i.test(ua0)) {
+    const a = document.querySelector('a[href*="apps.apple.com"]');
+    if (a) location.replace(a.href.replace(/ct=web-[^&]*/, 'ct=web-tiktok'));
   }
 }
 </script>
